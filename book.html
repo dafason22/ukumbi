@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book | Ukumbi Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><b>Ukumbi Hub</b><button class="menu" aria-expanded="false" aria-controls="links">&#9776; Menu</button><div id="links"><a href="index.html">Home</a><a href="halls.html">Halls</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="calendar.html">Calendar</a><a href="book.html" aria-current="page">Book</a><a href="manage.html">My bookings</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div></nav>
+<section id="book">
+  <h2>Online reservation</h2>
+  <form class="panel" id="form">
+    <div class="grid">
+      <label>Hall<select id="hall"></select></label>
+      <label>Date<input type="date" id="date" required></label>
+      <label>Full name<input id="name" required></label>
+      <label>Phone<input id="phone" type="tel" pattern="0[67][0-9]{8}" placeholder="07XXXXXXXX" required></label>
+      <label>Event type<select id="type"><option>Wedding</option><option>Send-off</option><option>Conference</option><option>Birthday</option></select></label>
+      <label>Guests<input id="guests" type="number" min="1" required></label>
+    </div>
+    <p style="margin:16px 0" id="price"></p>
+    <button>Reserve hall</button>
+    <p id="msg" role="status" style="margin-top:10px"></p>
+  </form>
+</section>
+
+<dialog id="pay">
+  <form id="payForm">
+    <h3>Booking payment</h3>
+    <p id="payInfo"></p>
+    <label>Amount<select id="amount"></select></label>
+    <label>Method<select><option>M-Pesa</option><option>Mixx by Yas</option><option>Airtel Money</option><option>Bank card</option></select></label>
+    <label>Phone or card number<input required inputmode="numeric"></label>
+    <p style="font-size:13px;margin:10px 0">Demo only. No money is taken.</p>
+    <button>Pay now</button> <button type="button" class="ghost" onclick="pay.close()">Pay later</button>
+  </form>
+</dialog>
+<footer>Ukumbi Hub, Dar es Salaam. Photos from Pexels.<br>Created by <a href="https://instagram.com/beinghendry_.01">beinghendry_.01</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
